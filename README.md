@@ -1,7 +1,55 @@
+<p align="center">
+  <a href="https://prism-ai-seeun.streamlit.app/"><img src="assets/prism_banner.png" alt="PRISM AI — 자료를 이해하고, 다음 배움을 찾다." width="100%"></a>
+</p>
+
+<p align="center">
+  <a href="https://prism-ai-seeun.streamlit.app/"><img src="https://static.streamlit.io/badges/streamlit_badge_black_white.svg" alt="Open in Streamlit"></a>
+  &nbsp;
+  <img src="https://img.shields.io/badge/Python-3.11+-3776AB?logo=python&logoColor=white" alt="Python 3.11+">
+  <img src="https://img.shields.io/badge/Streamlit-1.66-FF4B4B?logo=streamlit&logoColor=white" alt="Streamlit 1.66">
+  <img src="https://img.shields.io/badge/Gemini-API-7053a1?logo=googlegemini&logoColor=white" alt="Gemini API">
+</p>
+
+<p align="center">
+  <a href="https://prism-ai-seeun.streamlit.app/"><b>▶ 앱 바로 실행하기</b></a>
+  &nbsp;·&nbsp;
+  <a href="#화면-미리보기">화면 미리보기</a>
+  &nbsp;·&nbsp;
+  <a href="#기능">기능</a>
+  &nbsp;·&nbsp;
+  <a href="#로컬-실행">로컬 실행</a>
+</p>
+
+---
+
 # PRISM AI · 포스터에서 다음 배움까지
 
 공모전·대외활동·학회 포스터를 읽고, 준비에 필요한 실제 도서와 논문을 찾아주는 멀티모달 앱입니다.
 기존 PRISM 로고와 흰색·보라색 테마를 유지합니다.
+
+> 무료 호스팅이라 한동안 접속이 없으면 앱이 잠들 수 있습니다. "Zzzz" 화면이 보이면 **Yes, get this app back up!** 을 누르고 30초 정도 기다려 주세요.
+
+![PRISM AI 첫 화면](assets/screenshots/home.png)
+
+## 화면 미리보기
+
+| 포스터 분석 결과 | 도서·논문 연결 |
+| --- | --- |
+| ![사진에서 읽은 사실과 준비 조건을 반영한 설명](assets/screenshots/analysis_result.png) | ![포스터 주제와 연결된 도서·논문 카드](assets/screenshots/books_papers.png) |
+| 사진에서 읽은 사실과 AI의 준비 제안을 나눠 보여 줍니다. | 확인 가능한 출처 링크와 함께 도서·논문을 추천합니다. |
+
+<table>
+  <tr>
+    <td width="300"><img src="assets/screenshots/mobile.png" alt="PRISM AI 모바일 화면" width="280"></td>
+    <td>
+      <b>휴대폰에서도 사용할 수 있어요</b><br><br>
+      아래 QR을 휴대폰 카메라로 비추면 바로 열립니다.<br><br>
+      <img src="assets/prism_mobile_qr.png" alt="PRISM AI 실행 링크 QR 코드" width="160">
+    </td>
+  </tr>
+</table>
+
+> 위 화면은 앱의 **예시 화면 보기 · AI 요청 없음** 기능으로 만든 설명용 결과입니다.
 
 ## 기능
 - 포스터 분석: 사진 업로드, 실시간 카메라 미리보기와 수동 촬영, 최대 3회 자동 분석
@@ -12,13 +60,17 @@
 - 논문 읽기: 기존 PDF 핵심·데이터셋·원문 근거 기능 유지
 - JSON 리서치 노트 저장
 
-## 실행
+## 배포 주소
+
+| 구분 | 주소 |
+| --- | --- |
+| 화면 (Streamlit Community Cloud) | https://prism-ai-seeun.streamlit.app/ |
+| 백엔드 (Vercel) | https://my-ai-api-xi.vercel.app/ |
+
+## 로컬 실행
 `pip install -r requirements.txt` 이후 `streamlit run app.py`로 실행합니다.
 Streamlit Secrets에는 `API_URL`, `APP_ACCESS_CODE`를 등록합니다. 실제 값은 저장소에 넣지 않습니다.
 Gemini API 키는 Vercel 백엔드에만 둡니다.
-
-화면: https://prism-ai-seeun.streamlit.app/
-백엔드: https://my-ai-api-xi.vercel.app/
 
 ## 사용 범위
 카메라는 사용자가 켤 때만 작동합니다. 영상 미리보기는 로컬이며, 분석을 선택한 프레임만 전송합니다.
